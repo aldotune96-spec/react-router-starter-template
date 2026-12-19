@@ -1,26 +1,28 @@
+
 import logoLight from "./logo-light.svg";
 
 const domains = [
 	{
 		domain: "abinayamusic.biz.id",
-		nameservers: ["ns1.abinayamusic.biz.id", "ns2.abinayamusic.biz.id"],
-	},
-	{
+		nameservers: [
+			"ns1.abinayamusic.biz.id",
+			"ns2.abinayamusic.biz.id",
+		],
 	},
 ];
 
-// `message` masih diterima supaya home.tsx tidak error, tapi tidak dipakai lagi
 export function Welcome(_props: { message?: string }) {
 	return (
 		<div className="min-h-screen bg-white text-black">
 			<main className="flex items-center justify-center pt-8 pb-6">
-				<div className="flex-1 flex flex-col items-center gap-6 min-h-0">
+				<div className="flex min-h-0 flex-1 flex-col items-center gap-6">
 					<header className="flex flex-col items-center gap-2">
 						<img
 							src="https://abinayamusic.biz.id/l1.webp"
 							alt="PT Aldoku Multi Sinergi"
 							className="h-16 w-auto object-contain"
 						/>
+
 						<div className="w-[320px] max-w-[100vw] p-4">
 							<img
 								src={logoLight}
@@ -29,12 +31,14 @@ export function Welcome(_props: { message?: string }) {
 							/>
 						</div>
 					</header>
-					<div className="max-w-[760px] w-full px-4">
-						<nav className="rounded-3xl border border-gray-200 bg-white p-6 space-y-5">
+
+					<div className="w-full max-w-[760px] px-4">
+						<nav className="space-y-5 rounded-3xl border border-gray-200 bg-white p-6">
 							<div className="space-y-2 text-center">
 								<p className="text-lg font-semibold leading-6 text-black">
 									NAME SERVER PT ABINAYA MEDIA PUSTAKA
 								</p>
+
 								<p className="text-sm leading-5 text-black">
 									Berikut nameserver (NS) yang saat ini digunakan oleh
 									masing-masing domain.
@@ -50,14 +54,16 @@ export function Welcome(_props: { message?: string }) {
 										<a
 											href={`https://${domain}`}
 											target="_blank"
-											rel="noreferrer"
+											rel="noopener noreferrer"
 											className="font-semibold text-blue-700 hover:underline"
 										>
 											{domain}
 										</a>
+
 										<p className="text-xs text-black">
 											mengarah ke nameserver:
 										</p>
+
 										<ul className="mt-2 space-y-1">
 											{nameservers.map((ns) => (
 												<li
