@@ -19,7 +19,7 @@ export function Welcome(_props: { message?: string }) {
 					<header className="flex flex-col items-center gap-2">
 						<img
 							src="https://abinayamusic.biz.id/l1.webp"
-							alt="PT Aldoku Multi Sinergi"
+							alt="PT ABINAYA MEDIA PUSTAKA"
 							className="h-16 w-auto object-contain"
 						/>
 
